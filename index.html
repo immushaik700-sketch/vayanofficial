@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10100f">
+  <title>VAYAN — Premium Clothing | Wear Your Story</title>
+  <meta name="description" content="VAYAN — premium everyday T-shirts, shirts and pants. Wear your story. Official launch coming soon.">
+  <meta name="robots" content="index, follow">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2310100f'/%3E%3Ctext x='32' y='46' font-family='Georgia' font-size='42' text-anchor='middle' fill='%23c6a56a'%3EV%3C/text%3E%3C/svg%3E">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=1200&q=80">
+  <link rel="canonical" href="https://vayanofficial.in/">
+  <meta property="og:title" content="VAYAN — Wear Your Story">
+  <meta property="og:description" content="A new expression of everyday style. VAYAN is launching soon.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://vayanofficial.in/">
+  <style>
+    :root{--ink:#11110f;--paper:#f5f3ee;--gold:#c6a56a;--muted:#77756f;--line:#dedbd2}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:85px}
+    body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-serif}
+    a{color:inherit}.announcement{background:var(--gold);color:#171612;text-align:center;padding:10px 12px;font-size:11px;letter-spacing:2px;text-transform:uppercase}
+    .header{min-height:76px;padding:0 6%;display:flex;align-items:center;justify-content:space-between;background:#10100f;color:white;position:sticky;top:0;z-index:20;border-bottom:1px solid #302d27}
+    .logo{font-family:Georgia,serif;font-size:30px;letter-spacing:7px;color:#f6f0e5;text-decoration:none;white-space:nowrap}
+    .logo small{display:block;text-align:center;font:8px Arial;letter-spacing:4px;color:var(--gold);margin-top:2px}
+    .nav{display:flex;gap:25px;align-items:center}.nav a{color:#eee9df;text-decoration:none;font-size:12px;letter-spacing:1.4px;text-transform:uppercase}
+    .nav a:hover,.footer a:hover{color:var(--gold)}
+    .hero{min-height:590px;background:linear-gradient(90deg,rgba(0,0,0,.84),rgba(0,0,0,.2)),url('https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=1800&q=85') center/cover;display:flex;align-items:center;color:white;padding:8%}
+    .hero-copy{max-width:570px}.eyebrow{font-size:12px;letter-spacing:4px;color:var(--gold);text-transform:uppercase}
+    .hero h1{font:clamp(52px,8vw,92px)/.98 Georgia,serif;font-weight:400;margin:20px 0}
+    .hero p{color:#dedbd3;line-height:1.9;max-width:430px;font-size:16px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:15px 25px;border:1px solid var(--gold);background:var(--gold);color:#111;text-decoration:none;text-transform:uppercase;letter-spacing:1.5px;font-size:12px;font-weight:bold}
+    .btn-outline{background:transparent;color:white;margin-left:10px}
+    .section{padding:78px 6%}.section h2{font:42px Georgia,serif;font-weight:400;margin:12px 0}
+    .section-sub{font-size:14px;color:var(--muted);line-height:1.8;max-width:620px}
+    .categories{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}
+    .category{position:relative;min-height:390px;background:#ddd;overflow:hidden;color:white}
+    .category img{width:100%;height:100%;position:absolute;inset:0;object-fit:cover;transition:transform .5s}
+    .category:hover img{transform:scale(1.04)}
+    .category:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.78),transparent 72%)}
+    .category-copy{position:absolute;z-index:1;left:24px;right:20px;bottom:25px}
+    .category h3{font:34px Georgia,serif;font-weight:400;margin:0 0 9px}
+    .category span{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--gold)}
+    .story{display:grid;grid-template-columns:1fr 1fr;background:#151512;color:white}
+    .story-image{min-height:420px;background:url('https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1200&q=85') center/cover}
+    .story-copy{padding:10%;display:flex;flex-direction:column;justify-content:center}
+    .story-copy h2{font:46px Georgia,serif;font-weight:400;margin:15px 0}
+    .story-copy p{color:#c9c5bc;line-height:1.9;font-size:15px;max-width:450px}
+    .details-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:25px}
+    .info-card{border:1px solid var(--line);padding:25px;background:#f8f6f1}
+    .info-card h3{font:24px Georgia,serif;font-weight:400;margin:0 0 12px}
+    .info-card p,.info-card li{font-size:14px;line-height:1.9;color:#66635d}
+    .info-card ul{padding-left:18px;margin-bottom:0}
+    .contact{background:#e9e5dc;text-align:center;padding:68px 20px}
+    .contact h2{font:40px Georgia,serif;font-weight:400;margin:12px}
+    .contact p{color:var(--muted);font-size:14px;line-height:1.8}
+    .contact-links{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:24px}
+    .contact-links a{min-width:190px}
+    .footer{background:#10100f;color:#eee9df;padding:45px 6%;display:flex;justify-content:space-between;gap:25px;flex-wrap:wrap}
+    .footer p{font-size:13px;color:#aaa69d;line-height:1.8}.footer a{color:#c6a56a;text-decoration:none;font-size:13px}
+    .footer-nav{display:flex;gap:18px;flex-wrap:wrap;align-items:center}
+    @media(max-width:850px){.nav{gap:14px}.nav a{font-size:11px}.category{min-height:310px}.story{grid-template-columns:1fr}.story-image{min-height:300px}}
+    @media(max-width:650px){.header{position:static;padding:12px 5%;align-items:flex-start;gap:10px;flex-direction:column}.logo{font-size:25px}.nav{width:100%;justify-content:space-between;gap:8px;flex-wrap:wrap}.nav a{font-size:11px}.hero{min-height:510px;padding:9% 6%;background-position:60% center}.hero h1{font-size:58px}.hero p{font-size:13px}.section{padding:56px 5%}.section h2{font-size:36px}.categories{grid-template-columns:1fr;gap:13px}.category{min-height:350px}.details-grid{grid-template-columns:1fr}.story-copy{padding:12% 8%}.story-copy h2{font-size:38px}.footer{padding:35px 6%}}
+  </style>
+</head>
+<body>
+  <div class="announcement">VAYAN · Official launch coming soon</div>
+  <header class="header">
+    <a class="logo" href="#home">VAYAN<small>WEAR YOUR STORY</small></a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#home">Home</a><a href="#categories">Categories</a><a href="#policy">Policy</a><a href="#how-to-order">How to Order</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow">A new expression of everyday style</div>
+        <h1>Wear your<br>story.</h1>
+        <p>Thoughtfully selected everyday essentials, clean silhouettes and considered details. Discover a more personal expression of style with VAYAN.</p>
+        <a class="btn" href="#categories">Explore categories</a>
+        <a class="btn btn-outline" href="#story">Our philosophy</a>
+      </div>
+    </section>
+
+    <section class="section" id="categories">
+      <div class="eyebrow">The VAYAN collection</div>
+      <h2>Find your everyday.</h2>
+      <div class="section-sub">Explore the categories coming to VAYAN. Product details and availability will be announced at launch.</div>
+      <div class="categories">
+        <article class="category">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=85" alt="Minimal T-shirt style">
+          <div class="category-copy"><h3>T-Shirts</h3><span>Launching soon</span></div>
+        </article>
+        <article class="category">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1598033129183-c4f50c736f10?auto=format&fit=crop&w=900&q=85" alt="Classic shirt style">
+          <div class="category-copy"><h3>Shirts</h3><span>Launching soon</span></div>
+        </article>
+        <article class="category">
+          <img src="https://images.unsplash.com/photo-1473966968600-fa801b869a1a?auto=format&fit=crop&w=900&q=85" alt="Pants style">
+          <div class="category-copy"><h3>Pants</h3><span>Launching soon</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="story" id="story">
+      <div class="story-image" role="img" aria-label="Contemporary fashion editorial"></div>
+      <div class="story-copy">
+        <div class="eyebrow">Less, but considered</div>
+        <h2>Made for your everyday. Defined by you.</h2>
+        <p>VAYAN is built around a simple idea: what you wear should feel like you. Clean design, thoughtful details and comfort-led essentials come together in pieces made for your everyday story.</p>
+        <a class="btn" href="https://wa.me/919052339487?text=Hi%20VAYAN%2C%20please%20add%20me%20to%20the%20launch%20list." target="_blank" rel="noopener" style="align-self:flex-start;margin-top:12px">Join the launch list</a>
+      </div>
+    </section>
+
+    <section class="section" id="policy">
+      <div class="eyebrow">The details</div>
+      <h2>VAYAN policies.</h2>
+      <div class="section-sub">Our store has not launched yet. The final policy and order terms will be published here before purchases open.</div>
+      <div class="details-grid">
+        <article class="info-card"><h3>Shipping & Delivery</h3><p>Shipping areas, delivery timelines and any shipping charges will be clearly shared when the store launches. Please confirm delivery details with VAYAN before placing an order.</p></article>
+        <article class="info-card"><h3>Returns & Exchanges</h3><p>Return and exchange terms will be published here before orders open. Please wait for official instructions from VAYAN before sending any payment.</p></article>
+        <article class="info-card"><h3>Privacy</h3><p>Contact details shared with VAYAN should only be used to respond to your enquiry or assist with an order. Do not share passwords, OTPs or payment PINs with anyone claiming to represent the store.</p></article>
+        <article class="info-card"><h3>Payments</h3><p>Payment options, including whether Cash on Delivery is available for your location, will be confirmed at launch. VAYAN is not accepting payments at this time.</p></article>
+      </div>
+    </section>
+
+    <section class="section" id="how-to-order">
+      <div class="eyebrow">A simple process</div>
+      <h2>How to order.</h2>
+      <div class="details-grid">
+        <article class="info-card"><h3>01 — Discover</h3><p>Explore T-shirts, shirts and pants on our website and follow our Instagram for launch announcements.</p></article>
+        <article class="info-card"><h3>02 — Enquire</h3><p>When ordering opens, contact us through our official WhatsApp number to ask about products, sizes and availability.</p></article>
+        <article class="info-card"><h3>03 — Confirm</h3><p>Review the final product details, delivery address, total and available payment method before confirming any order.</p></article>
+        <article class="info-card"><h3>04 — Delivery</h3><p>Once orders officially open, we will share dispatch and delivery updates through the contact details you provide.</p></article>
+      </div>
+    </section>
+
+    <section class="contact">
+      <div class="eyebrow">Be part of the story</div>
+      <h2>VAYAN is launching soon.</h2>
+      <p>Follow us for launch updates, collection previews and announcements.<br>We are not accepting orders or payments yet.</p>
+      <div class="contact-links">
+        <a class="btn" href="https://www.instagram.com/vayanofficial.in/" target="_blank" rel="noopener">Instagram</a>
+        <a class="btn" href="https://wa.me/919052339487?text=Hi%20VAYAN%2C%20I%27d%20like%20to%20know%20about%20the%20launch." target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div><a class="logo" href="#home">VAYAN<small>WEAR YOUR STORY</small></a><p>Everyday essentials. A story of your own.</p></div>
+    <div><b style="font:20px Georgia">Connect with VAYAN</b><p>Instagram: @vayanofficial.in<br>WhatsApp: +91 90523 39487<br>Website: vayanofficial.in</p></div>
+    <div class="footer-nav"><a href="#home">Home</a><a href="#categories">Categories</a><a href="#policy">Policy</a><a href="#how-to-order">How to Order</a></div>
+    <div><p>© 2026 VAYAN. All rights reserved.<br>Launching soon.</p></div>
+  </footer>
+</body>
+</html>
